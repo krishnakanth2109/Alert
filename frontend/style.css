@@ -1,0 +1,48 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #1a1a2d;
+    background: linear-gradient(110deg, #1a1a2d 50%, #111122 50%);
+    overflow-x: hidden;
+}
+.login-card {
+    background-color: rgba(40, 42, 54, 0.85);
+    border: 1px solid #44475a;
+    backdrop-filter: blur(10px);
+    animation: fadeIn 0.6s ease-in-out;
+}
+.card {
+    background-color: #282a36;
+    border: 1px solid #44475a;
+    animation: fadeInUp 0.5s ease-out forwards;
+    opacity: 0;
+}
+.alert {
+    animation: fadeInUp 0.5s ease-out forwards;
+    opacity: 0;
+    border-width: 4px; border-right: 1px solid; border-top: 1px solid; border-bottom: 1px solid;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+.new-alert-glow {
+    animation: fadeInUp 0.5s ease-out, alert-glow 1.5s ease-out;
+}
+:root {
+    --bs-alert-color-info: #98c379; --bs-alert-bg-info: #2c313a; --bs-alert-border-color-info: #98c379;
+    --bs-alert-color-warning: #e5c07b; --bs-alert-bg-warning: #32302a; --bs-alert-border-color-warning: #e5c07b;
+    --bs-alert-color-critical: #e06c75; --bs-alert-bg-critical: #352a2a; --bs-alert-border-color-critical: #e06c75;
+}
+.alert.Info { background-color: var(--bs-alert-bg-info); color: var(--bs-alert-color-info); border-color: var(--bs-alert-border-color-info); }
+.alert.Warning { background-color: var(--bs-alert-bg-warning); color: var(--bs-alert-color-warning); border-color: var(--bs-alert-border-color-warning); }
+.alert.Critical { background-color: var(--bs-alert-bg-critical); color: var(--bs-alert-color-critical); border-color: var(--bs-alert-border-color-critical); }
+.btn-primary { 
+    --bs-btn-bg: #6272a4; --bs-btn-border-color: #6272a4; 
+    --bs-btn-hover-bg: #7184c2; --bs-btn-hover-border-color: #7184c2;
+}
+.btn { transition: all 0.2s ease; }
+.btn:hover { transform: translateY(-2px); box-shadow: 0 4px 8px rgba(0,0,0,0.3); }
+@keyframes fadeIn { from { opacity: 0; transform: scale(0.9); } to { opacity: 1; transform: scale(1); } }
+@keyframes fadeInUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes alert-glow {
+  0% { box-shadow: 0 0 5px rgba(255, 255, 255, 0.1), 0 0 10px rgba(255, 255, 255, 0.1); }
+  50% { box-shadow: 0 0 20px rgba(255, 255, 255, 0.4), 0 0 30px rgba(255, 255, 255, 0.2); }
+  100% { box-shadow: 0 0 5px rgba(255, 255, 255, 0.1), 0 0 10px rgba(255, 255, 255, 0.1); }
+}
